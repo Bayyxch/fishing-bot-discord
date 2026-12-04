@@ -17,14 +17,14 @@ Tidebound is a Discord fishing RPG inspired by the broad progression loop of Rob
 
 ## Stack and data model
 
-- Node.js 20.11+, TypeScript and discord.js v14.
+- Node.js 22+, TypeScript and discord.js v14.
 - Fish, rods, bait, locations, mutations and quests are maintained as version-controlled JSON in `data/`. The bot reads these local files at startup; it does not fetch catalogue content from a remote database or API.
 - SQLite (better-sqlite3) is used only for player saves: coins, XP, inventory, equipped gear, discoveries and quest progress. This is a local runtime save file, not the source of fish definitions.
 - Game-specific odds, rewards, shop prices and progression are original balancing values. The `baseOdds` property is a balancing index used by the weighted selector, not a promise of an exact global probability.
 
 ## Setup
 
-1. Install Node.js 20.11 or newer.
+1. Install Node.js 22 or newer.
 2. Create a Discord application and add a bot.
 3. Invite it with the `bot` and `applications.commands` scopes. It needs permission to send messages, embed links and attach files in the channels where it will be used.
 4. Copy `.env.example` to `.env` and fill in your bot token and application/client ID.
