@@ -1,0 +1,7 @@
+[
+  { "id": "earthworm", "name": "Earthworm", "price": 0, "luckBonus": 0, "mutationBonus": 0, "description": "A reliable all-purpose bait.", "asset": "assets/baits/earthworm.png" },
+  { "id": "shrimp", "name": "Silver Shrimp", "price": 180, "luckBonus": 7, "mutationBonus": 0.2, "description": "A tasty bait that attracts a wider variety of fish.", "asset": "assets/baits/shrimp.png" },
+  { "id": "glow_grub", "name": "Glow Grub", "price": 900, "luckBonus": 15, "mutationBonus": 0.7, "description": "A luminous grub favoured by unusual species.", "asset": "assets/baits/glow_grub.png" },
+  { "id": "coral_chunk", "name": "Coral Chunk", "price": 4200, "luckBonus": 24, "mutationBonus": 1.3, "description": "Reef-scented bait for more valuable catches.", "asset": "assets/baits/coral_chunk.png" },
+  { "id": "abyssal_lure", "name": "Abyssal Lure", "price": 12500, "luckBonus": 38, "mutationBonus": 2.2, "description": "A strange lure made for the darkest waters.", "asset": "assets/baits/abyssal_lure.png" }
+]

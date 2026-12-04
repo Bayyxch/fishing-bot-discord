@@ -1,0 +1,7 @@
+[
+  { "id": "shimmering", "name": "Shimmering", "multiplier": 1.6, "weight": 55, "emoji": "✨", "description": "A soft iridescent sheen covers the fish." },
+  { "id": "golden", "name": "Golden", "multiplier": 2.4, "weight": 25, "emoji": "🌟", "description": "Its scales gleam with a rich golden colour." },
+  { "id": "shadow", "name": "Shadow", "multiplier": 3.2, "weight": 12, "emoji": "🌑", "description": "An exceptionally dark variation from the deep." },
+  { "id": "ancient", "name": "Ancient", "multiplier": 5, "weight": 6, "emoji": "🗿", "description": "An old and unusual variation with a striking appearance." },
+  { "id": "celestial", "name": "Celestial", "multiplier": 8, "weight": 2, "emoji": "🌌", "description": "A near-mythical fish marked by a radiant glow." }
+]

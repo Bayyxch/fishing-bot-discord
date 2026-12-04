@@ -1,0 +1,9 @@
+[
+  { "id": "starter_rod", "name": "Driftwood Rod", "price": 0, "luck": 0, "speed": 0, "maxWeight": 8, "description": "A simple rod for learning the ropes.", "asset": "assets/rods/starter_rod.png" },
+  { "id": "fiberglass_rod", "name": "Fiberglass Rod", "price": 280, "luck": 8, "speed": 7, "maxWeight": 35, "description": "A dependable first upgrade with a smoother reel.", "asset": "assets/rods/fiberglass_rod.png" },
+  { "id": "carbon_rod", "name": "Carbon Rod", "price": 1250, "luck": 18, "speed": 14, "maxWeight": 120, "description": "Lightweight and responsive, built for reef fishing.", "asset": "assets/rods/carbon_rod.png" },
+  { "id": "tidecaller_rod", "name": "Tidecaller Rod", "price": 6200, "luck": 32, "speed": 22, "maxWeight": 450, "description": "A balanced rod tuned for strong offshore fish.", "asset": "assets/rods/tidecaller_rod.png" },
+  { "id": "abyssal_rod", "name": "Abyssal Rod", "price": 18500, "luck": 48, "speed": 30, "maxWeight": 1800, "description": "A deep-water specialist with excellent rare-fish control.", "asset": "assets/rods/abyssal_rod.png" },
+  { "id": "glacier_rod", "name": "Glacier Rod", "price": 34000, "luck": 62, "speed": 38, "maxWeight": 4200, "description": "A cold-forged rod designed for heavy, stubborn catches.", "asset": "assets/rods/glacier_rod.png" },
+  { "id": "astral_rod", "name": "Astral Rod", "price": 78000, "luck": 85, "speed": 52, "maxWeight": 12000, "description": "An endgame rod with exceptional luck and lifting power.", "asset": "assets/rods/astral_rod.png" }
+]

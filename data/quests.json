@@ -1,0 +1,5 @@
+[
+  { "id": "daily_casts", "title": "Cast Away", "type": "catch", "target": 5, "rewardCoins": 180, "rewardXp": 35, "description": "Catch 5 fish today." },
+  { "id": "daily_trade", "title": "Market Day", "type": "sell", "target": 3, "rewardCoins": 240, "rewardXp": 45, "description": "Sell 3 fish today." },
+  { "id": "daily_quality", "title": "Something Special", "type": "rare_catch", "target": 1, "rewardCoins": 320, "rewardXp": 60, "description": "Catch a Rare fish or better today." }
+]

@@ -1,0 +1,8 @@
+[
+  { "id": "sunny_shallows", "name": "Sunny Shallows", "unlockLevel": 1, "ticketPrice": 0, "description": "Warm beginner waters with friendly fish and gentle currents.", "fishIds": ["sardine", "anchovy", "chub_mackerel", "sea_bream", "clownfish", "blue_tang"], "weatherBonus": 0 },
+  { "id": "mangrove_delta", "name": "Mangrove Delta", "unlockLevel": 3, "ticketPrice": 120, "description": "A winding estuary where freshwater meets the sea.", "fishIds": ["tilapia", "common_carp", "walking_catfish", "barramundi", "mudskipper"], "weatherBonus": 2 },
+  { "id": "coral_kingdom", "name": "Coral Kingdom", "unlockLevel": 6, "ticketPrice": 450, "description": "Bright reefs, hidden crevices and colourful tropical species.", "fishIds": ["clownfish", "blue_tang", "lionfish", "parrotfish", "moray_eel", "manta_ray"], "weatherBonus": 5 },
+  { "id": "open_ocean", "name": "Open Ocean", "unlockLevel": 10, "ticketPrice": 1200, "description": "A wide blue expanse where powerful pelagic fish roam.", "fishIds": ["yellowfin_tuna", "mahi_mahi", "sailfish", "blue_marlin", "whale_shark", "manta_ray", "ocean_sunfish"], "weatherBonus": 8 },
+  { "id": "frostbound_fjord", "name": "Frostbound Fjord", "unlockLevel": 14, "ticketPrice": 2300, "description": "Icy northern water home to patient cold-water giants.", "fishIds": ["atlantic_cod", "rainbow_trout", "arctic_char", "greenland_shark", "ocean_sunfish"], "weatherBonus": 5 },
+  { "id": "abyssal_trench", "name": "Abyssal Trench", "unlockLevel": 18, "ticketPrice": 5000, "description": "A mysterious deep-sea zone with the rarest catalogue entries.", "fishIds": ["gulper_eel", "oarfish", "anglerfish", "coelacanth", "greenland_shark"], "weatherBonus": 12 }
+]
