@@ -21,11 +21,11 @@ export const locations = loadJson<LocationDefinition[]>("locations.json");
 export const mutations = loadJson<MutationDefinition[]>("mutations.json");
 export const quests = loadJson<QuestDefinition[]>("quests.json");
 
-export const fishById = new Map(fish.map((item) => [item.id, item]));
-export const rodsById = new Map(rods.map((item) => [item.id, item]));
-export const baitsById = new Map(baits.map((item) => [item.id, item]));
-export const locationsById = new Map(locations.map((item) => [item.id, item]));
-export const mutationsById = new Map(mutations.map((item) => [item.id, item]));
+export const fishById = new Map(fish.map((item) => [item.id, item] as const));
+export const rodsById = new Map(rods.map((item) => [item.id, item] as const));
+export const baitsById = new Map(baits.map((item) => [item.id, item] as const));
+export const locationsById = new Map(locations.map((item) => [item.id, item] as const));
+export const mutationsById = new Map(mutations.map((item) => [item.id, item] as const));
 
 function assertUniqueIds<T extends { id: string }>(label: string, entries: T[]): void {
   const ids = new Set<string>();
